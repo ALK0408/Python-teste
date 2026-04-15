@@ -1,1 +1,1 @@
-f = open('receitas.txt','r')
+f = os.walk('receita.txt','r')
